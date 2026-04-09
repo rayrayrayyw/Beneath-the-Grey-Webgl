@@ -3,12 +3,12 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity Web Player | testProject</title>
+    <title>Unity Web Player | Beneath the Grey</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
   </head>
   <body>
-    <div id="unity-container" class="unity-desktop">
+    <div id="unity-container">
       <canvas id="unity-canvas" width=1920 height=1080 tabindex="-1"></canvas>
       <div id="unity-loading-bar">
         <div id="unity-logo"></div>
@@ -49,15 +49,15 @@
         codeUrl: buildUrl + "/Beneath-the-Grey-Webgl.wasm",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "DefaultCompany",
-        productName: "testProject",
+        productName: "Beneath the Grey",
         productVersion: "1.0",
         showBanner: unityShowBanner,
       };
 
-      // Render at exactly 1920x1080 internally (matches Unity editor)
+      // Disable auto-sync so Unity renders at exactly 1920x1080
       config.matchWebGLToCanvasSize = false;
 
-      // Scale canvas to fit browser/iframe while keeping 16:9 aspect ratio
+      // Scale canvas to fit the browser/iframe while keeping 16:9
       function fitCanvas() {
         var w = window.innerWidth;
         var h = window.innerHeight;
